@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas XI E - SMAN 1 PLUMPANG</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link active" data-target="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-target="about">About</a></li>
+                <li><a href="#" class="nav-link" data-target="struktur">Struktur</a></li>
+                <li><a href="#" class="nav-link" data-target="anggota">Anggota</a></li>
+                <li><a href="#" class="nav-link" data-target="piket">Piket</a></li>
+                <li><a href="#" class="nav-link" data-target="jadwal">Jadwal</a></li>
+                <li><a href="#" class="nav-link" data-target="galery">Galeri</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="content-section active">
+            <h1 class="welcome-text">Welcome to XI E</h1>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>Tentang Kelas XI E</h2>
+            <img src="img/LOGO KLS XI-E.jpeg" alt="Logo Kelas XI E" class="logo-kelas"> <div class="about-container">
+                <img src="img/FOTBAR ABUPUTIH 1.jpeg" alt="Foto Kelas XI E" class="class-photo"> <div class="class-description">
+                    <p>Kelas XI E adalah salah satu kelas di SMAN 1 PLUMPANG. Di dalamnya ada 18 siswa laki-laki dan 11 siswa perempuan dengan karakter yang beragam ada yang pintar, ada yang biasa saja, bahkan ada juga yang kadang sedikit nakal. Tapi justru dari perbedaan itulah suasana kelas XI E jadi seru dan nggak pernah membosankan.</p>
+                    <p>Meskipun tiap anak punya sikap yang berbeda, mereka tetap kompak dan saling dukung satu sama lain. Entah dalam belajar, ngerjain tugas bareng, atau ikut kegiatan sekolah, XI E selalu bisa menunjukkan kekeluargaan yang kuat.</p>
+                    <p>Guru-guru pun mempunyai penilaian tersendiri dengan kelas ini karena warganya rame tapi sopan, aktif tapi tetap tahu batas. Suasana belajar di kelas XI E selalu hidup, penuh tawa, dan semangat.</p>
+                    <p>Kelas ini bukan cuma tempat buat belajar pelajaran sekolah, tapi juga tempat tumbuh bareng, saling bantu, dan bikin banyak kenangan seru yang nggak bakal dilupain.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="struktur" class="content-section">
+            <h2>Struktur Kelas XI E</h2>
+            <div class="org-chart">
+                <ul>
+                    <li>
+                        <div class="node level-1">
+                            <strong>Wali Kelas</strong><br>Pak Mukhlisin S.Pd
+                        </div>
+                        <ul>
+                            <li>
+                                <div class="node level-2">
+                                    <strong>Ketua Kelas</strong><br>Hanaya Hoshi Putra Tajita
+                                </div>
+                                <ul>
+                                    <li>
+                                        <div class="node level-3">
+                                            <strong>Wakil Ketua Kelas</strong><br>Sheila Fadinatuz Zahra
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="node level-3">
+                                            <strong>Sekretaris</strong><br>Avida Kusuma Endiartiningtyas
+                                        </div>
+                                        <ul>
+                                            <li>
+                                                <div class="node level-4">
+                                                    <strong>Wakil Sekretaris</strong><br>Siti Azizah
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <div class="node level-3">
+                                            <strong>Bendahara</strong><br>Igna Shifa Gofur
+                                        </div>
+                                        <ul>
+                                            <li>
+                                                <div class="node level-4">
+                                                    <strong>Wakil Bendahara</strong><br>Romadhotin
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="anggota" class="content-section">
+            <h2>Anggota Kelas</h2>
+            <p class="attendance-info">Klik untuk menambah absensi. Klik kanan (atau tahan lama di HP) untuk mengurangi.</p>
+            <div class="student-list">
+                <div class="student-card" id="student-1">
+                     <h3>1. ACHMAD PUGUH HERLAMBANG</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                
+                <div class="student-card" id="student-2">
+                     <h3>2. AGA TIRTA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-3">
+                     <h3>3. AGUS PRANOTO</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-4">
+                     <h3>4. AHIDA NUR AMALINA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-5">
+                     <h3>5. AKHMAD KHUDZAIFI AL-HABIBI</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-6">
+                     <h3>6. ALFIAN</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                
+                <div class="student-card" id="student-7">
+                     <h3>7. AMELIA YULIANTIKA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-8">
+                     <h3>8. AVIDA KUSUMA ENDIARTININGTYAS</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-9">
+                     <h3>9. DANI AKBAR DWI PRATAMA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-10">
+                     <h3>10. DEFAL KRAMUDUMA HENANDRA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-11">
+                     <h3>11. DHIKA PRATAMA WARDANA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-12">
+                     <h3>12. EVAN MARCELLO</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-13">
+                     <h3>13. HANAYA HOSHI PUTRA TAJITA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-14">
+                     <h3>14. IGNA SHIFA GOFUR</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-15">
+                     <h3>15. KAFIN KHOIRUDIN</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-16">
+                     <h3>16. MAYA DWI ROSALYA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-17">
+                     <h3>17. MOH. FADLOL RIZQIQA RAMADHANI</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-18">
+                     <h3>18. MUHAMMADD ALIEF FAAZA AL-AQSHO</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+
+                <div class="student-card" id="student-19">
+                     <h3>19. MUHAMMAD EZAR GIAN ARVINSO</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-20">
+                     <h3>20.MUHAMMAD IQBAL ARVYANSAH</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-21">
+                     <h3>21.MUHAMMAD JAUHAR RAFI</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-22">
+                     <h3>22.NIXON BAYAN NAKA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-23">
+                     <h3>23.NOVITA SASA HARDIYANTI</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-24">
+                     <h3>24.PUTRI NAZIR NUR AINYA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-25">
+                     <h3>25.ROMADHOTIN</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-26">
+                     <h3>26.SHEILA FADINATUZ ZAHRA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-27">
+                     <h3>27.SITI AZIZAH</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-28">
+                     <h3>28.WIDYA AYU ANGGRAINI</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                <div class="student-card" id="student-29">
+                     <h3>29.YOVANZA TRITITAN PRASTYA</h3>
+                    <div class="attendance-controls">
+                        <button class="att-btn hadir" data-type="hadir">Hadir: <span class="count">0</span></button>
+                        <button class="att-btn sakit" data-type="sakit">Sakit: <span class="count">0</span></button>
+                        <button class="att-btn izin" data-type="izin">Izin: <span class="count">0</span></button>
+                        <button class="att-btn alfa" data-type="alfa">Alfa: <span class="count">0</span></button>
+                    </div>
+                    <div class="last-updated">Terakhir update: <span class="timestamp">-</span></div>
+                </div>
+                </div>
+        </section>
+
+        <section id="piket" class="content-section">
+            <h2>Jadwal Piket Kelas XI E</h2>
+            <div class="piket-grid">
+                <div class="day-card">
+                    <h3>SENIN</h3>
+                    <ul>
+                        <li>PUGUH</li>
+                        <li>IQBAL</li>
+                        <li>AGUS</li>
+                        <li>SHEILA</li>
+                        <li>IGNA</li>
+                        <li>NDOTIN</li>
+                    </ul>
+                </div>
+                <div class="day-card">
+                    <h3>SELASA</h3>
+                    <ul>
+                        <li>DHIKA</li>
+                        <li>DANI</li>
+                        <li>EVAN</li>
+                        <li>RAFI</li>
+                        <li>ZHIRA</li>
+                        <li>VITA</li>
+                    </ul>
+                </div>
+                <div class="day-card">
+                    <h3>RABU</h3>
+                    <ul>
+                        <li>AGA</li>
+                        <li>DEFAL</li>
+                        <li>HANAYA</li>
+                        <li>KAFIN</li>
+                        <li>VIDA</li>
+                        <li>AZIZAH</li>
+                    </ul>
+                </div>
+                <div class="day-card">
+                    <h3>KAMIS</h3>
+                    <ul>
+                        <li>ALFIAN</li>
+                        <li>HABIB</li>
+                        <li>FAZA</li>
+                        <li>WIDYA</li>
+                        <li>MAYA</li>
+                    </ul>
+                </div>
+                <div class="day-card">
+                    <h3>JUMAT</h3>
+                    <ul>
+                        <li>EGY</li>
+                        <li>TITAN</li>
+                        <li>FADLOL</li>
+                        <li>AMEL</li>
+                        <li>ALIN</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="jadwal" class="content-section">
+            <h2>Jadwal Pelajaran</h2>
+            <div class="schedule-grid">
+                <div class="day-card">
+                    <h3>Senin</h3>
+                    <ol>
+                        <li>Ekonomi</li>
+                        <li>B. Inggris</li>
+                        <li>BK</li>
+                        <li>B. Jawa</li>
+                    </ol>
+                </div>
+                <div class="day-card">
+                    <h3>Selasa</h3>
+                    <ol>
+                        <li>Sejarah</li>
+                        <li>PJOK</li>
+                        <li>Matematika</li>
+                        <li>PKWU</li>
+                        <li>B. Indonesia</li>
+                    </ol>
+                </div>
+                <div class="day-card">
+                    <h3>Rabu</h3>
+                    <ol>
+                        <li>Sosiologi</li>
+                        <li>Biologi</li>
+                        <li>Informatika</li>
+                        <li>B. Indonesia</li>
+                        <li>Ekonomi</li>
+                    </ol>
+                </div>
+                <div class="day-card">
+                    <h3>Kamis</h3>
+                    <ol>
+                        <li>PKN</li>
+                        <li>SBK</li>
+                        <li>Matematika</li>
+                        <li>Sosiologi</li>
+                        <li>PJOK</li>
+                    </ol>
+                </div>
+                <div class="day-card">
+                    <h3>Jum'at</h3>
+                    <ol>
+                        <li>PAI</li>
+                        <li>Biologi</li>
+                        <li>Informatika</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="galery" class="content-section">
+            <h1 class="gallery-title">XI E</h1>
+            <h3 class="gallery-subtitle">SMAN 1 PLUMPANG</h3>
+
+            <div class="gallery-hero">
+                <img src="img/FOTBAR ABUPUTIH 2.jpeg" alt="Foto Kenangan XI E"> <h2 class="overlay-text">welcome everyone</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <img src="img/FOTBAR MAKKAH.jpeg" alt="foto 1" class="gallery-item">
+                <img src="img/FOTBAR PANTAI 1.jpeg" alt="foto 1" class="gallery-item"> 
+                <img src="img/FOTBAR PANTAI 2.jpeg" alt="foto 2" class="gallery-item">
+                 <img src="img/FOTO KERANG XI-E.jpeg" alt="foto 3" class="gallery-item">
+                 <img src="img/laki1.jpg" alt="foto 4" class="gallery-item">
+                 <img src="img/laki2.jpg" alt="foto 5" class="gallery-item">
+                 <img src="img/CIWI XI E.jpg" alt="foto 6" class="gallery-item">
+                 <img src="img/CIWI3.jpg" alt="foto 7" class="gallery-item">
+                 <img src="img/CIWI 2.jpg" alt="foto 7" class="gallery-item">
+                 <img src="img/FOTBAR ABUPUTIH 1.jpeg" alt="foto 7" class="gallery-item">
+                 <img src="img/FOTBAR ABUPUTIH 2.jpeg" alt="foto 7" class="gallery-item">
+                 <img src="img/FOTBAR ABUPUTIH 3.jpeg" alt="foto 7" class="gallery-item">
+                 <img src="img/SEKELAS.jpg" alt="foto 7" class="gallery-item">
+                 <img src="img/SEKELAS2.jpg" alt="foto 7" class="gallery-item">
+
+                 </div>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/xie.officials?igsh=MWdjbHZ3bWJreG8z" target="_blank" class="social-link instagram">
+                    <i class="fab fa-instagram"></i> Instagram <span class="arrow">&rarr;</span>
+                </a>
+                <a href="https://www.tiktok.com/@xie.officials_?_t=ZS-90ftNbIDOcR&_r=1" target="_blank" class="social-link tiktok">
+                    <i class="fab fa-tiktok"></i> TikTok <span class="arrow">&rarr;</span>
+                </a>
+            </div>
+
+            <button id="show-anon-form" class="anon-button">
+                Kirim Pesan Anonim <span class="arrow">&rarr;</span>
+            </button>
+        </section>
+
+    </main>
+
+    <div id="anon-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>XI E Anonim Message</h2>
+            <p>Kirim pesan anonim untuk kelas...</p>
+            <form id="anon-form">
+                <label for="anon-name">Nama (Boleh kosong)</label>
+                <input type="text" id="anon-name" placeholder="Anonim">
+                
+                <label for="anon-comment">Komentar</label>
+                <textarea id="anon-comment" rows="4" placeholder="Tulis pesanmu di sini..." required></textarea>
+                
+                <button type="submit">Kirim Pesan</button>
+            </form>
+            <div id="form-feedback" style="display:none;"></div>
+            
+            <div id="sent-messages-container">
+                <h3>Pesan yang Telah Dikirim:</h3>
+                <div id="last-message-display">
+                    <p>Belum ada pesan terkirim.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
